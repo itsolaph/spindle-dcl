@@ -1,0 +1,49 @@
+{
+  "ecs7": true,
+  "runtimeVersion": "7",
+  "display": {
+    "title": "SPINDLE — Fell the Strider",
+    "description": "A 5-minute Decentraland final boss fight. Your footsteps spin a golden thread — run closed loops around the 30m Tripod Strider's legs to bind and topple it before its stomps sever your line.",
+    "navmapThumbnail": "images/scene-thumbnail.png",
+    "favicon": "favicon_asset"
+  },
+  "owner": "",
+  "contact": {
+    "name": "olaph",
+    "email": ""
+  },
+  "main": "bin/index.js",
+  "tags": ["game", "boss-fight", "action", "game-over-2026"],
+  "scene": {
+    "parcels": [
+      "0,0", "1,0", "2,0", "3,0",
+      "0,1", "1,1", "2,1", "3,1",
+      "0,2", "1,2", "2,2", "3,2",
+      "0,3", "1,3", "2,3", "3,3"
+    ],
+    "base": "0,0"
+  },
+  "spawnPoints": [
+    {
+      "name": "sanctuary_entrance",
+      "default": true,
+      "position": {
+        "x": [31, 33],
+        "y": [0.5, 0.5],
+        "z": [8, 9]
+      },
+      "cameraTarget": {
+        "x": 32,
+        "y": 14,
+        "z": 32
+      }
+    }
+  ],
+  "worldConfiguration": {
+    "name": "REPLACE_WITH_YOUR_WORLD.dcl.eth"
+  },
+  "featureToggles": {
+    "voiceChat": "disabled",
+    "portableExperiences": "disabled"
+  }
+}
