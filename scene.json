@@ -40,7 +40,7 @@
     }
   ],
   "worldConfiguration": {
-    "name": "REPLACE_WITH_YOUR_WORLD.dcl.eth"
+    "name": "rgl41.dcl.eth"
   },
   "featureToggles": {
     "voiceChat": "disabled",
